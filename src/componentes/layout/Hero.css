@@ -1,0 +1,25 @@
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 92%;
+    max-width: 1750px;
+    margin: 0 auto 20px;
+    min-height: 450px;
+    background-color: var(--color-primario);
+
+}
+
+.hero-texto {
+    /* background-color: var(--color-primario); */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-imagen {
+    width: 100%;
+    /* margin-top: auto; */
+    padding: 8px 0px;
+}

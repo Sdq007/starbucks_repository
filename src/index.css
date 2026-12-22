@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+    /* Marca */
+    --color-primario: #00754a;
+
+    --color-fondo-hero: #006241;
+
+    --color-fondo-suave: #d4e9e2;
+    /* tarjeta "Unirse a algo más grande" */
+    --color-unirse: #01764b;
+    --color-unirse-secundario: #127971;
+    /* Neutros */
+    --color-blanco: #ffffff;
+    /* fondo del header y la página */
+    --color-texto: #212121;
+    /* menú y texto principal */
+    --color-texto-suave: #777777;
+    /* links del footer */
+    --color-borde: #999;
+    /* letras del footer */
+
+    /* Detalles */
+    --sombra-header: 0 3px 3px rgba(0, 0, 0, .1);
+}
+
+body {
+    font-family: 'Noto Sans', sans-serif;
+}
+
+a {
+    color: #000000de;
+    text-decoration: none;
+    font-size: .875rem;
+    letter-spacing: .1em;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+
+.contenedor {
+
+    width: 95%;
+    max-width: 1200px;
+    margin: auto;
+}

@@ -1,0 +1,46 @@
+.joinsection {
+    background-color: var(--color-fondo-suave);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    width: 92%;
+    max-width: 1750px;
+    margin: 20px auto;
+    min-height: 450px;
+    padding: 10px 0;
+}
+
+.joinsection-txt {
+    justify-self: center;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    text-align: center;
+    color: rgb(0, 117, 74);
+    padding: 0 20px;
+    font-weight: 600;
+}
+
+.unirse {
+    font-size: clamp(2rem, 3vw, 2.9rem);
+    line-height: 1.2;
+    font-weight: 600;
+    /* text-wrap: balance; */
+}
+
+.oportunidades {
+    font-size: 1.15rem;
+    font-weight: 400;
+}
+
+.joinsection-img {
+    display: flex;
+    justify-content: center;
+}
+
+.joinsection-img img {
+    max-width: 100%;
+    height: auto;
+}
