@@ -61,7 +61,7 @@ export const Footer = () => {
                     </ul>
 
                     <p className='footer-copy'>
-                        © {new Date().getFullYear()} Starbucks Cofee Company. Reservados todos los derechos
+                        © {new Date().getFullYear()} Starbucks Cofee Company. Reservados todos los derechos.
                     </p>
                 </div>
 
